@@ -31,7 +31,7 @@ decision-making.
 ## Project status
 | Step | What | State |
 |---|---|---|
-| 1 | Environment setup | In progress |
+| 1 | Environment setup | Done |
 | 2-17 | Dataset, EDA, cleaning, modelling, SHAP, app, deployment | Not started |
 
 This table is updated as each step is finished and merged.
