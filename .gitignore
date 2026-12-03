@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Temporary Python files
+__pycache__/
+*.pyc
+
+# Jupyter notebook autosave copies
+.ipynb_checkpoints/
+
+# Secrets and local settings
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
